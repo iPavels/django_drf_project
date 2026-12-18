@@ -45,7 +45,7 @@ cd django_drf_project
 Создайте файл `.env` на основе примера:
 
 ```bash
-cp .env.example .env
+cp .env.template .env
 ```
 
 Откройте `.env` и укажите свои значения:

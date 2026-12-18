@@ -1,9 +1,10 @@
-from materials.tasks import send_course_update_notification
 from django.shortcuts import get_object_or_404
+from drf_spectacular.utils import extend_schema
 from rest_framework import generics, status, viewsets
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
+
 from materials.models import Course, Lesson, Subscription
 from materials.paginators import CoursePagination
 from materials.permissions import IsOwnerOrModerator, is_moderator
@@ -12,7 +13,7 @@ from materials.serializers import (
     LessonSerializer,
     SubscriptionResponseSerializer,
 )
-from drf_spectacular.utils import extend_schema
+from materials.tasks import send_course_update_notification
 
 
 class CourseViewSet(viewsets.ModelViewSet):
