@@ -1,8 +1,7 @@
 from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 
-from users.models import User
-from users.models import Payment
+from users.models import Payment, User
 
 
 @admin.register(User)

@@ -5,7 +5,7 @@ __pycache__/
 venv/
 .env
 .env.*
-!.env.example
+!.env.template
 .idea/
 .vscode/
 .DS_Store
@@ -15,3 +15,4 @@ staticfiles/
 *.log
 .coverage
 celerybeat-schedule*
+django_drf_db_backup.sql
