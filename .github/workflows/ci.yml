@@ -126,4 +126,4 @@ jobs:
           ssh -i ~/.ssh/deploy_key \
             -o StrictHostKeyChecking=yes \
             "$SERVER_USER@$SERVER_HOST" \
-            "cd '$DEPLOY_PATH' && git pull --ff-only origin feature/ci-cd-deployment && docker compose up -d --build"
+            "cd '$DEPLOY_PATH' && git pull --ff-only origin feature/ci-cd-deployment && docker compose up -d --build && docker compose restart nginx"
