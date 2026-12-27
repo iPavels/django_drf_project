@@ -1,8 +1,8 @@
+from drf_spectacular.utils import extend_schema_field
 from rest_framework import serializers
+
 from materials.models import Course, Lesson, Subscription
 from materials.validators import validate_youtube_url
-from drf_spectacular.utils import extend_schema_field
-from materials.models import Course, Lesson
 
 
 class LessonSerializer(serializers.ModelSerializer):

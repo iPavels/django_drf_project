@@ -1,15 +1,14 @@
 from unittest.mock import patch
 
-from django.core.cache import cache
-from materials.tasks import send_course_update_notification
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
+from django.core.cache import cache
 from django.urls import reverse
 from rest_framework import status
-from rest_framework.test import APITestCase, APIClient
+from rest_framework.test import APIClient, APITestCase
 
 from materials.models import Course, Lesson, Subscription
-
+from materials.tasks import send_course_update_notification
 
 User = get_user_model()
 
